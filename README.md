@@ -3,7 +3,7 @@
 # 🎄 Advent of Code 2026 – Moje cesta (JavaScript)
 
 ![AoC 2026](https://img.shields.io/badge/Advent%20of%20Code-2026-brightgreen?style=for-the-badge)
-![Stars](https://img.shields.io/badge/Stars-8%20%2F%2050-gold?style=for-the-badge)
+![Stars](https://img.shields.io/badge/Stars-8%20%2F%2024-gold?style=for-the-badge)
 ![Language](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge)
 
 </div>
