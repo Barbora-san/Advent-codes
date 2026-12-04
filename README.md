@@ -8,7 +8,7 @@
 
 </div>
 
-Tady jsou moje řešení úloh z Advent of Code 2026. Cílem nebylo napsat nejchytřejší jednořádkový „code golf“ na světě, ale **vymyslet vlastní funkční logiku**, pochopit, proč to funguje.
+Tady jsou moje řešení úloh z [Advent of Code 2026](https://adventofcode.com). Cílem nebylo napsat nejchytřejší jednořádkový „code golf“ na světě, ale **vymyslet vlastní funkční logiku**, pochopit, proč to funguje.
 
 ---
 
