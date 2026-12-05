@@ -35,6 +35,10 @@ Tady jsou moje řešení úloh z [Advent of Code 2026](https://adventofcode.com)
 * **Myšlenka:** Hledám nejmenší délku opakujícího se vzoru `L`, aby se na stejných pozicích nepotkaly dvě různé barvy (otazníky `?` nevadí). V Part 2 stačilo jen spojit všechny řádky do jednoho obřího textu.
 * **Co jsem se naučila:** Že když člověk hned napoprvé navrhne čistou logiku pro jeden řádek, druhá část úlohy je pak otázkou úpravy pár slovíček 😎. Také jsem zjistila, že přesně tyto dva algoritmy využívají procesory pro výpočetní výkon.
 
+### Den 5: Chytrá mikrovlnka
+* **Myšlenka:** Hledám součet všech unikátních čísel, která lze získat nejvýše 3 stisky tlačítek (jejich funkce se mění podle vstupu). V rozšířené variantě mám stejná tlačítka, ale počet stisků není omezený – limituje mě jen čtyřmístný displej mikrovlnky.
+* **Co jsem se naučila:** Že spoléhat se na to, že jde jen o malý počet kombinací, není udržitelné a vede to k záseku ve chvíli, kdy přestane platit limit 3 stisků.
+
 ---
 
 ## ⚠️ Poznámka k souborům
