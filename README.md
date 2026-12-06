@@ -3,7 +3,7 @@
 # 🎄 Advent of Code 2026 – Moje cesta (JavaScript)
 
 ![AoC 2026](https://img.shields.io/badge/Advent%20of%20Code-2026-brightgreen?style=for-the-badge)
-![Stars](https://img.shields.io/badge/Stars-8%20%2F%2024-gold?style=for-the-badge)
+![Stars](https://img.shields.io/badge/Stars-12%20%2F%2024-gold?style=for-the-badge)
 ![Language](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge)
 
 </div>
@@ -39,7 +39,9 @@ Tady jsou moje řešení úloh z [Advent of Code 2026](https://adventofcode.com)
 * **Myšlenka:** Hledám součet všech unikátních čísel, která lze získat nejvýše 3 stisky tlačítek (jejich funkce se mění podle vstupu). V rozšířené variantě mám stejná tlačítka, ale počet stisků není omezený – limituje mě jen čtyřmístný displej mikrovlnky.
 * **Co jsem se naučila:** Že spoléhat se na to, že jde jen o malý počet kombinací, není udržitelné a vede to k záseku ve chvíli, kdy přestane platit limit 3 stisků.
 
----
+### Den 6: Cibulová světýlka
+* **Myšlenka:** Rozmotávám zamotaný řetěz do pravidelné čtvercové mřížky podle toho, která světýlka spolu sousedí. Prvně „loupáním“ obvodů hledám střed a poté pomocí kotevních bodů zjišťuji správné otočení a souřadnice.
+* **Co jsem se naučila:** Orientovat se v prostorovém uspořádání pomocí matematických výpočtů a postupně rozdělit a zase poskládat složitý problém.
 
 ## ⚠️ Poznámka k souborům
 Vstupní data (`input.txt`) a texty zadání tu nejsou (jsou v `.gitignore`), aby se dodržela pravidla Advent of Code. Kód si ale klidně projdi!
