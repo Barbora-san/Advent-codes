@@ -43,5 +43,9 @@ Tady jsou moje řešení úloh z [Advent of Code 2026](https://adventofcode.com)
 * **Myšlenka:** Rozmotávám zamotaný řetěz do pravidelné čtvercové mřížky podle toho, která světýlka spolu sousedí. Prvně „loupáním“ obvodů hledám střed a poté pomocí kotevních bodů zjišťuji správné otočení a souřadnice.
 * **Co jsem se naučila:** Orientovat se v prostorovém uspořádání pomocí matematických výpočtů a postupně rozdělit a zase poskládat složitý problém.
 
+### Den 7: Co není v hlavě musí být v souřadnicích
+* **Myšlenka:**Měli jsem si sebou vzít určitý předmět, ale zapomněli ho. Naštěstí náš backub má souřadnice jak ho najít. Tudíž budeme skládat spoustu 2D poloh abychom našku naši potřebnou.
+* **Co jsem se naučila:**
+* 
 ## ⚠️ Poznámka k souborům
 Vstupní data (`input.txt`) a texty zadání tu nejsou (jsou v `.gitignore`), aby se dodržela pravidla Advent of Code. Kód si ale klidně projdi!
